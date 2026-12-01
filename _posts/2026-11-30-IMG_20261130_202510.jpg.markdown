@@ -1,0 +1,8 @@
+---
+layout: post
+title: "IMG_20261130_202510"
+date: 2026-11-30
+categories: kof archive
+---
+
+![Image Alt](https://k0f.github.io/assets/IMG_20261130_202510.jpg)
