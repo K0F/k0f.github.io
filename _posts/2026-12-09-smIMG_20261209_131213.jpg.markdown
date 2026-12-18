@@ -1,0 +1,8 @@
+---
+layout: post
+title: "smIMG_20261209_131213"
+date: 2026-12-09
+categories: kof archive
+---
+
+![Image Alt](https://k0f.github.io/assets/smIMG_20261209_131213.jpg)
