@@ -1,0 +1,8 @@
+---
+layout: post
+title: "IMG_20261224_081752"
+date: 2026-12-24
+categories: kof archive
+---
+
+![Image Alt]({{ site.baseurl }}/assets/IMG_20261224_081752.jpg)
