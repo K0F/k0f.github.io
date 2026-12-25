@@ -1,0 +1,8 @@
+---
+layout: post
+title: "PF_Pešek_Regéczy_2027"
+date: 2026-12-25
+categories: kof archive
+---
+
+![Image Alt]({{ site.baseurl }}/assets/PF_Pešek_Regéczy_2027.jpg)
