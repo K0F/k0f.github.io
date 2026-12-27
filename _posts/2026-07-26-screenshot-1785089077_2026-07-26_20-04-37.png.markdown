@@ -1,0 +1,8 @@
+---
+layout: post
+title: "screenshot-1785089077_2026-07-26_20-04-37"
+date: 2026-07-26
+categories: kof archive
+---
+
+![Image Alt]({{ site.baseurl }}/assets/screenshot-1785089077_2026-07-26_20-04-37.png)
